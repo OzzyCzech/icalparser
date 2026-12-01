@@ -1,5 +1,19 @@
 # Changelog
 
+## 5.0.2 (2026-12-01)
+
+### Fixed
+
+- Windows timezones and Outlook display names resolve to the current IANA names (`Asia/Kolkata`, `Europe/Kyiv`,
+  `America/Argentina/Buenos_Aires`, `America/Nuuk`, `Asia/Yangon`, `Asia/Kathmandu`, `America/Indiana/Indianapolis`)
+  instead of old names that are only backward links in the IANA database; on systems without them (e.g. Ubuntu 26.04
+  without `tzdata-legacy`) `India Standard Time`, `FLE Standard Time` and 5 others did not resolve (#119)
+
+### Added
+
+- Windows timezones `Alberta Standard Time`, `British Columbia Standard Time` and `Manitoba Standard Time` from
+  CLDR (#119)
+
 ## 5.0.1 (2026-10-21)
 
 ### Fixed
