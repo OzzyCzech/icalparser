@@ -1,6 +1,10 @@
 name: Typo Tests
 on: [ pull_request ]
 
+permissions:
+  contents: read
+  checks: write
+
 jobs:
   misspell:
     name: Check for typos / misspells
